@@ -94,9 +94,3 @@
 - 📄 프로젝트 보고서(PDF) : [2차 프로젝트 보고서](report/2차프로젝트%20이재혁.pdf)
 - 📓 분석코드(ipynb) : [분석코드](분석코드/2차_미니프로젝트_분석코드.ipynb)
 
-# 🔗 배지 및 이모지 공식 소스 링크
-| 용도 | 사이트 이름 | 링크 |
-| :--- | :--- | :--- |
-| 배지 생성 | Shields.io | https://shields.io/ |
-| 로고/색상 검색 | Simple Icons | https://simpleicons.org/ |
-| 이모지 검색 | Emoji Cheat Sheet | https://github.com/ikatyang/emoji-cheat-sheet |
